@@ -1,9 +1,13 @@
 # .zeros(value)
 # .ones(val)
 # .one((row,col))
+# full(shape,val)
 import numpy as np
 array=np.zeros(5)
 print(array)
 
 array1=np.ones((2,3))
 print(array1)
+print("\n")
+array2=np.full((2,4),7)
+print(array2)
