@@ -1,0 +1,1021 @@
+Emp_ID,Name,Age,Salary (INR),Experience (Years),City,Department,Performance Rating
+101,Amit Sharma,27,650000,4,Delhi,IT,4.5
+102,Riya Gupta,32,NaN,8,Mumbai,HR,3.8
+103,Rajesh Verma,45,inf,inf,Bangalore,Finance,4.9
+104,Priya Singh,29,720000,6,Kolkata,IT,4.2
+105,Sunil Kumar,26,500000,3,Chennai,Sales,NaN
+106,Alok Mehta,52,2000000,28,Hyderabad,Operations,5.0
+107,Kavita Yadav,31,inf,10,Pune,IT,4.0
+108,Pankaj Mishra,24,-45000,2,Jaipur,Marketing,3.5
+109,Deepika Reddy,48,3000000,30,Bangalore,Management,5.0
+110,Ramesh Patil,29,720000,6,Kolkata,IT,4.2
+111,Meera Nair,34,820000,9,Kochi,HR,4.3
+112,Sameer Desai,37,1100000,15,Delhi,Finance,4.8
+113,Swati Joshi,29,650000,5,Mumbai,IT,4.6
+114,Vinod Iyer,55,5000000,35,Chennai,Management,5.0
+115,Anjali Saxena,23,380000,1,Pune,HR,3.9
+116,Manish Khanna,40,1250000,18,Hyderabad,Operations,4.7
+117,Arjun Pandey,31,750000,7,Jaipur,IT,4.4
+118,Neha Kapoor,28,NaN,4,Bangalore,IT,3.8
+119,Amit Sharma,27,650000,4,Delhi,IT,4.5
+120,Rohit Bansal,36,980000,12,Mumbai,Finance,4.9
+121,Suresh Choudhary,42,inf,20,Hyderabad,Operations,4.5
+122,Sneha Tiwari,25,550000,2,Kolkata,Sales,3.6
+123,Gopal Das,51,4800000,32,Kochi,Management,4.9
+124,Preeti Sharma,33,770000,8,Pune,HR,4.1
+125,Kriti Rao,28,985615,0,Unknown,Marketing,3.1
+126,Pooja Kulkarni,22,695080,4,Indore,Sales,4.1
+127,Kabir Malhotra,38,1070950,4, NOIDA ,Sales,3.3
+128,Simran Kaur,45,1733225,2,Chennai,Support,4.6
+129,Akash Tiwari,35,659372,3,Chennai,Management,3.6
+130,Karan Gill,31,659378,8,N/A,Sales,3.7
+131,Varun Joshi,57,1787619,20,Lucknow,Sales,3.7
+132,Kabir Malhotra,46,1143858,11,Bangalore,Sales,3.8
+133,Ira Mukherjee,50,579324,16, gurugram ,Support,4.9
+134,Ananya Bose,21,1010783,2,Noida,Support,2.9
+135,Ananya Bose,54,581257,0, HYDERABAD ,Legal,3.7
+136,Vivaan Shah,26,580518,7,Noida,HR,3.8
+137,Rohan Das,33,856755,9,NaN,Management,4.1
+138,Ishita Rao,21,261849,0, delhi ,Research,3.1
+139,Ananya Bose,51,290431,15,Noida,Engineering,3.5
+140,Tanvi Shah,27,550493,0,Indore,Management,3.3
+141,Pooja Kulkarni,25,429669,7,Mumbai,Support,2.6
+142,Karan Gill,24,891503,1, delhi ,Management,5.0
+143,Kriti Rao,34,455164,1,Indore,Legal,3.9
+144,Sara Khan,32,344917,1, mumbai ,Legal,4.2
+145,Dev Patel,54,1679380,20,Kolkata,Marketing,4.2
+146,Karan Gill,50,662417,6,Kochi,HR,3.0
+147,Pooja Kulkarni,60,778379,41, delhi ,Support,4.2
+148,Ira Mukherjee,39,342565,19,Indore,Sales,3.4
+149,Varun Joshi,38,555941,1,Hyderabad, I.T. ,4.4
+150,Pooja Kulkarni,30,797180,8,Gurugram,Information Technology,3.4
+151,Tanvi Shah,36,398228,3,Noida,operations,3.9
+152,Sana Sheikh,47,922149,0,Indore,finance,4.8
+153,Nisha Reddy,51,539003,14,Gurgaon,Sales,4.8
+154,Akash Tiwari,38,638832,11,Kochi,Research,3.5
+155,Dev Patel,27,538686,9,Hyderabad,Management,4.3
+156,Kriti Rao,54,2077304,34,Indore,Research,4.9
+157,Yash Thakur,40,744453,16,Lucknow,Marketing,3.5
+158,Maya Iyer,57,419193,19,Kochi,Management,4.6
+159,Ira Mukherjee,51,1179060,10,MUMBAI,Research,3.2
+160,Kabir Malhotra,23,383219,1,Ahmedabad,Engineering,4.6
+161,Mohit Arora,21,841299,0,Kolkata,Management,2.9
+162,Simran Kaur,56,255252,38,Noida,Ops,4.7
+163,Karan Gill,36,361250,8,Jaipur,Support,4.1
+164,Tara Kapoor,45,"₹835,764",22,Indore,finance,3.0
+165,Nisha Reddy,22,1125778,4,Jaipur,Management,2.5
+166,Aarav Mehta,35,824127,15,Chennai,Sales,3.6
+167,Aarav Mehta,55,703780,1,Ahmedabad,Management,3.9
+168,Akash Tiwari,42,635534,24, CHENNAI ,Management,4.4
+169,Aarav Mehta,25,332581,0,Kolkata,it,3.0
+170,Maya Iyer,59,504798,38,Noida,HR,4.5
+171,Maya Iyer,58,582146,40,MUMBAI,Sales,4.2
+172,Aisha Verma,53,1341428,21,Gurugram,Information Technology,3.6
+173,Tara Kapoor,38,906021,19,Noida,Support,3.7
+174,Dev Patel,50,284405,24,Delhi,operations,NaN
+175,Pooja Kulkarni,33,896339,2,Indore,Sales,3.5
+176,Pooja Kulkarni,36,606847,9,Ahmedabad,Research,3.4
+177,Nikhil Bhat,28,516856,3,MUMBAI,Operations,4.4
+178,Aarav Mehta,33,-24293,9,Hyderabad,Sales,2.9
+179,Aisha Verma,52,1322293,6,Ahmedabad,Information Technology,3.2
+180,Maya Iyer,57,1251724,3,Bangalore,Finance,4.5
+181,  simran kaur  ,49,472720,19,Pune,Legal,3.3
+182,Tara Kapoor,36,NaN,5, mumbai ,Support,2.9
+183,Aditya Jain,35,899886,8,Ahmedabad,Research,4.2
+184,Rohan Das,40,1282572,19,Chennai,Legal,Not Rated
+185,Ira Mukherjee,NaN,576241,19,DELHI,Marketing,2.7
+186,Tara Kapoor,54,677196,28,BANGALORE,Marketing,5.0
+187,  pooja kulkarni  ,52,408131,18,Pune,Research,4.5
+188,Nisha Reddy,21,388448,3,DELHI,Management,3.0
+189,Sara Khan,NaN,1172580,7,Lucknow,it,4.0
+190,Tara Kapoor,30,1581304,7,Kochi,Marketing,4.3
+191,Tara Kapoor,29,720876,NaN,Noida,Marketing,4.5
+192,Dev Patel,52,1302468,9,Kochi,Engineering,3.7
+193,Mohit Arora,35,915044,13,Hyderabad,Other,4.4
+194,Rohan Das,42,525976,3,Mumbai,Engineering,3.8
+195,Ira Mukherjee,46,914923,20, gurugram ,hr,3.3
+196,Nikhil Bhat,39,1747590,7,N/A,Human Resources,4.9
+197,Rahul Sethi,44,735366,13,Kolkata, FINANCE ,3.8
+198,Karan Gill,30,1773352,3,Lucknow,Engineering,3.1
+199,Rohan Das,58,180000,19,Pune,Research,4.2
+200,Rahul Sethi,39,1178643,0,Pune,Research,3.2
+201,Karan Gill,35,786780,11,Lucknow,Sales,3.0
+202,Vivaan Shah,40,636267,14,Ahmedabad,IT,3.4
+203,Aisha Verma,53,788822,17,Chennai,finance,4.8
+204,NaN,46,251366,27,Hyderabad,Support,2.7
+205,Simran Kaur,44,664645,3,Kolkata,Research,3.7
+206,Ishita Rao,40,912771,20, mumbai ,Management,2.8
+207,Tara Kapoor,55,1690728,26,Indore,Legal,4.3
+208,Nisha Reddy,49,563983,15,MUMBAI,Ops,5.0
+209,Vivaan Shah,59,480776,1,Noida,it,3.3
+210,Vivaan Shah,59,569128,inf,NaN,Marketing,5.0
+211,Kriti Rao,41,1240840,0,Chennai,finance,2.6
+212,Varun Joshi,60,898643,2,Kochi,Research,3.3
+213,Vivaan Shah,25,560430,1,Ahmedabad,operations,2.9
+214,Nikhil Bhat,48,994629,3, gurugram ,Human Resources,4.1
+215,Vivaan Shah,41,791132,13,Lucknow,Ops,3.1
+216,Ira Mukherjee,56,1277714,3,Kochi,Legal,3.9
+217,Aditya Jain,59,509762,19,Mumbai,Ops,3.9
+218,Simran Kaur,48,626318,27,Noida,N/A,4.5
+219,Vivaan Shah,40,604507,inf,DELHI,Ops,3.0
+220,Nikhil Bhat,42,335338,5, CHENNAI ,Ops,4.3
+221,Aditya Jain,48,882659,15,Jaipur,Legal,3.5
+222,Aditya Jain,23,865799,1,Ahmedabad,NaN,2.6
+223,Siddharth Nair,32,752112,2,Kochi,Management,4.3
+224,Mohit Arora,25,659215,5,Pune,Legal,3.9
+225,Tara Kapoor,44,344336,2, gurugram ,Management,2.8
+226,Nisha Reddy,28,595093,8,Kolkata,Support,4.8
+227,Nikhil Bhat,30,621154,12,MUMBAI,Research,2.9
+228,Kabir Malhotra,60,482422,20,Hyderabad,Research,2.9
+229,Varun Joshi,23,686335,0,Gurugram,Ops,3.2
+230,Vivaan Shah,57,936642,12,Ahmedabad,Operations,Not Rated
+231,Yash Thakur,49,-97726,10,Hyderabad,operations,4.8
+232,Vivaan Shah,59,825583,9, mumbai ,operations,4.0
+233,Kriti Rao,42,864132,4,Indore,NaN,4.6
+234,Vivaan Shah,34,719911,10,Kolkata,Engineering,3.1
+235,Vivaan Shah,42,261059,24,Bengaluru,Legal,4.0
+236,Sana Sheikh,36,739142,14,Chennai,Legal,4.4
+237,Yash Thakur,57,775261,28,Noida,Engineering,3.2
+238,Siddharth Nair,51,2906940,23,Mumbai,Support,4.3
+239,Yash Thakur,35,674704,inf,DELHI,operations,3.5
+240,Aisha Verma,30,885297,2,NaN,it,4.8
+241,Sara Khan,59,735817,33, mumbai ,Management,4.4
+242,Mohit Arora,55,394374,1,Kochi,Research,3.9
+243,Siddharth Nair,44,1406171,2,Kochi,Support,NaN
+244,Ananya Bose,25,1134147,50,Indore,Sales,4.1
+245,  kabir malhotra  ,50,1158800,30,BANGALORE,Research,4.5
+246,Aditya Jain,55,454823,30, delhi ,Marketing,4.4
+247,Aisha Verma,49,1622316,24, bangalore ,Ops,3.7
+248,Rohan Das,27,346906,1,Lucknow,Ops,3.2
+249,Kabir Malhotra,48,1035712,8,Noida,Other,4.9
+250,Varun Joshi,49,2501945,2, mumbai ,finance,3.1
+251,Varun Joshi,57,NaN,8,Hyderabad,Support,3.5
+252,Aisha Verma,37,549280,14,Ahmedabad,Sales,3.2
+253,Pooja Kulkarni,41,792253,21,Indore,operations,2.7
+254,Aarav Mehta,28,568591,3,Kolkata,finance,4.5
+255,Rahul Sethi,51,319644,33,Noida,Management,3.5
+256,Tara Kapoor,56,778822,37,Noida, FINANCE ,4.9
+257,Aditya Jain,43,418135,16, gurugram ,Marketing,2.7
+258,Simran Kaur,58,973160,inf, LUCKNOW ,finance,4.1
+259,Varun Joshi,34,452319,13,Lucknow,Legal,2.6
+260,Aditya Jain,24,1759064,1,Pune,Engineering,3.7
+261,Rohan Das,44,487496,16,Mumbai,Support,3.3
+262,Aditya Jain,31,628250,13,NaN,Operations,4.3
+263,Maya Iyer,36,1173220,6,Hyderabad,Legal,2.6
+264,Ishita Rao,37,381113,11,Hyderabad,Management,2.6
+265,Yash Thakur,60,849948,39, bangalore ,hr,-1
+266,Siddharth Nair,51,1539174,33,Bengaluru,Engineering,4.0
+267,Aisha Verma,53,309809,34,Indore,Engineering,3.9
+268,Sana Sheikh,22,830162,4,Chennai,Engineering,4.9
+269,Mohit Arora,NaN,865241,4,Kolkata,Research,2.6
+270,Dev Patel,51,1152946,3,Kochi, FINANCE ,3.0
+271,Karan Gill,37,379840,19,Kolkata,Engineering,4.9
+272,Sana Sheikh,41,362789,15,Kochi,Ops,4.8
+273,Kabir Malhotra,30,999385,4,Chennai, I.T. ,4.9
+274,  sara khan  ,38,883079,4,Ahmedabad,HR,4.4
+275,Aisha Verma,29,860784,0, BANGALORE ,Support,3.5
+276,Akash Tiwari,35,907432,17,Bengaluru,IT,3.5
+277,Dev Patel,21,515975,2,Ahmedabad,Legal,2.8
+278,Varun Joshi,33,852192,3, bangalore ,Ops,4.3
+279,Yash Thakur,46,881181,26,Kochi,Management,3.3
+280,Aarav Mehta,38,506325,10,Ahmedabad,Marketing,4.3
+281,Maya Iyer,40,2092781,22,Lucknow,hr,4.8
+282,Aditya Jain,56,973289,30,Noida,Support,4.2
+283,Siddharth Nair,57,389497,7,Gurugram,it,3.9
+284,Rohan Das,49,1076185,NaN,Bangalore,NaN,3.8
+285,Pooja Kulkarni,25,438780,0,N/A,Management,4.3
+286,Yash Thakur,47,1156287,11,Jaipur,Management,4.7
+287,Sara Khan,55,1418422,25,Bangalore,Support,4.3
+288,NaN,50,477563,22,Chennai,Finance,3.0
+289,  tanvi shah  ,59,1274016,2,Ahmedabad,Engineering,4.2
+290,Rahul Sethi,53,941150,18,Gurgaon,Sales,4.8
+291,Rahul Sethi,47,1178745,9,DELHI,Marketing,3.9
+292,Yash Thakur,54,2128790,20,Pune,Management,2.9
+293,Vivaan Shah,24,655310,4,Pune,Management,3.9
+294,  simran kaur  ,33,495475,1,Pune,Marketing,4.2
+295,Kriti Rao,42,459822,9,Kolkata,IT,4.8
+296,Nisha Reddy,41,478845,9,Jaipur,Management,3.8
+297,Rahul Sethi,NaN,718860,6,Hyderabad,Operations,3.5
+298,Pooja Kulkarni,35,904793,12, gurugram ,Legal,3.1
+299,Diya Menon,43,873277,5,Indore, FINANCE ,3.9
+300,NaN,21,1182071,3, gurugram ,Finance,4.1
+301,Aarav Mehta,52,755382,NaN,Kochi,IT,3.9
+302,Aditya Jain,32,1668227,1,Kochi,Human Resources,2.9
+303,Varun Joshi,35,648402,9,  GURUGRAM  ,NaN,4.6
+304,Tanvi Shah,52,3348160,27,Noida,Research,3.3
+305,Pooja Kulkarni,38,1058057,NaN,Lucknow,Human Resources,4.8
+306,Rahul Sethi,46,468078,2,BANGALORE,Marketing,3.9
+307,Kabir Malhotra,43,416165,1,Pune,hr,3.1
+308,Yash Thakur,49,977925,31,Hyderabad,Sales,3.9
+309,Varun Joshi,26,663261,NaN,Pune,Finance,4.3
+310,Pooja Kulkarni,-3,1110730,1,Pune, FINANCE ,NaN
+311,Sara Khan,47,972970,12,Indore,Human Resources,4.8
+312,Nisha Reddy,38,720551,13,Jaipur,Marketing,4.5
+313,Dev Patel,46,470754,10,Pune,Legal,4.5
+314,Dev Patel,33,326003,15, bangalore ,Ops,4.9
+315,Diya Menon,28,586686,9,Ahmedabad,Sales,5.0
+316,Maya Iyer,25,1201219,6,Jaipur,Research,2.8
+317,Pooja Kulkarni,46,843723,17,Gurugram,Support,4.2
+318,Varun Joshi,43,378008,5,Ahmedabad,NaN,2.6
+319,Sara Khan,53,824949,33,Ahmedabad,Support,NaN
+320,Kriti Rao,27,927040,4,Mumbai,Management,2.8
+321,NaN,49,461255,20,Chennai,HR,2.6
+322,Rohan Das,56,816169,10,Kochi,Operations,3.6
+323,Aditya Jain,49,"₹774,399",27, delhi ,Management,4.3
+324,Siddharth Nair,50,399989,7,Lucknow,Marketing,4.7
+325,Simran Kaur,32,913109,13,Indore,Research,4.5
+326,Tara Kapoor,45,1020966,13,Bengaluru,Legal,3.9
+327,Nisha Reddy,32,1360695,5,Ahmedabad,Engineering,2.6
+328,NaN,52,1338981,26,Jaipur,Engineering,2.9
+329,Nikhil Bhat,52,351551,54,Ahmedabad,Human Resources,2.8
+330,Tanvi Shah,36,447765,9,Jaipur,IT,3.2
+331,Sana Sheikh,60,995597,40,Bengaluru,Management,4.0
+332,Siddharth Nair,39,994913,9,Chennai,Legal,4.9
+333,Dev Patel,29,995603,11,Kolkata,Finance,2.9
+334,Nisha Reddy,26,6242122,6,Indore,Support,3.2
+335,Tara Kapoor,43,1026656,2,Pune,Support,3.0
+336,Sana Sheikh,42,1400569,NaN, delhi ,IT,2.7
+337,Karan Gill,29,1267465,10,Bangalore,Marketing,4.7
+338,Aarav Mehta,35,1073133,13,NaN,Research,4.3
+339,Yash Thakur,48,630602,22,Jaipur,Finance,2.7
+340,Rahul Sethi,29,1138544,10,Bangalore,Research,2.7
+341,Ananya Bose,49,490300,13,MUMBAI,Human Resources,2.9
+342,Aarav Mehta,59,658406,38,Noida,Marketing,4.9
+343,Sara Khan,24,574283,6,Jaipur,Sales,3.5
+344,Nikhil Bhat,57,NaN,26,Kochi,,4.2
+345,Nikhil Bhat,46,2678830,16,Lucknow,Marketing,4.3
+346,Rahul Sethi,53,268560,13,Kochi, FINANCE ,3.3
+347,Simran Kaur,36,1093912,2,Mumbai,Management,3.6
+348,Karan Gill,43,308919,16,Noida,Support,NaN
+349,Rahul Sethi,48,578541,8,MUMBAI,Support,3.2
+350,Kriti Rao,27,1365117,9,Indore,Research,2.8
+351,Sara Khan,23,776989,4,Pune,Research,3.1
+352,Kabir Malhotra,32,414599,3, delhi ,Support,4.9
+353,Aisha Verma,40,506060,19,Jaipur,Sales,3.4
+354,Mohit Arora,22,NaN,1,Hyderabad,Support,4.1
+355,Vivaan Shah,54,501885,15,Jaipur,Management,4.9
+356,Yash Thakur,26,844821,1,Bangalore,Support,4.1
+357,Sara Khan,46,769035,22,Hyderabad,Operations,3.6
+358,Maya Iyer,28,524105,8,Noida,operations,3.0
+359,Nisha Reddy,41,2438753,4,N/A,hr,3.1
+360,Sana Sheikh,56,1062870,15,Jaipur,HR,2.8
+361,Aditya Jain,26,246224,4,DELHI,hr,5.0
+362,Ira Mukherjee,57,830994,27,Jaipur,Management,2.6
+363,Pooja Kulkarni,60,521177,15,Chennai,Research,3.7
+364,Aisha Verma,55,1198602,1,Noida,Management,4.3
+365,Aisha Verma,35,485018,0,DELHI,Marketing,4.5
+366,Sana Sheikh,24,704133,6,Ahmedabad,Sales,4.6
+367,Rahul Sethi,43,990110,18,Indore,it,4.3
+368,Siddharth Nair,26,1207416,0,Ahmedabad,Sales,3.0
+369,Vivaan Shah,41,387575,1,Bangalore, I.T. ,4.0
+370,Aisha Verma,31,623967,11,Noida,Management,4.1
+371,Maya Iyer,58,577583,11,Chennai,Management,4.3
+372,Simran Kaur,23,523607,1,Hyderabad,Legal,4.8
+373,Varun Joshi,31,1980437,10, gurugram ,hr,NaN
+374,Aisha Verma,45,937121,14,BANGALORE,Management,4.7
+375,Karan Gill,49,374872,4,Chennai,IT,2.6
+376,Varun Joshi,59,1242520,39,Indore,Engineering,2.6
+377,  ananya bose  ,55,2409703,16,Chennai,Research,3.2
+378,Diya Menon,59,1323359,30,MUMBAI,Sales,2.6
+379,Yash Thakur,26,325193,8, bangalore ,Management,3.4
+380,Tara Kapoor,27,574640,1,Hyderabad,Research,4.5
+381,Tanvi Shah,51,1505490,15,Chennai,Engineering,2.7
+382,Vivaan Shah,49,508189,11,Kolkata,Finance,4.5
+383,Dev Patel,25,957354,NaN,Kochi,Management,3.5
+384,Rahul Sethi,28,1148396,6,Bangalore,Finance,3.9
+385,Vivaan Shah,52,450456,30,BANGALORE,IT,3.2
+386,Tanvi Shah,42,725843,9,Chennai,Marketing,4.6
+387,Rohan Das,38,180000,13,Lucknow,Legal,2.7
+388,Vivaan Shah,31,426947,1,Indore,Marketing,3.8
+389,Karan Gill,23,652728,3,N/A, I.T. ,4.3
+390,NaN,51,377583,22,Bangalore,operations,4.6
+391,Tanvi Shah,34,NaN,8,Pune,Research,NaN
+392,Varun Joshi,37,341550,19,Indore,Marketing,4.9
+393,Ira Mukherjee,60,588777,25, mumbai ,Legal,2.5
+394,Varun Joshi,41,805916,8,Lucknow,Marketing,4.3
+395,Aisha Verma,41,1657015,46,Indore,finance,2.6
+396,Akash Tiwari,51,340477,22,Chennai,Support,4.6
+397,Nisha Reddy,32,1421990,10,Lucknow,Operations,2.7
+398,Simran Kaur,51,754233,3,Ahmedabad,Research,4.0
+399,Rahul Sethi,30,437135,2,Hyderabad,Sales,3.5
+400,Karan Gill,32,967030,5,Delhi,Research,2.5
+401,Ishita Rao,48,836775,12,Jaipur,Management,NaN
+402,Maya Iyer,21,539128,1,Indore,Sales,4.7
+403,Vivaan Shah,54,779353,33,Pune,operations,NaN
+404,Siddharth Nair,35,606770,48,Indore,Sales,2.6
+405,Ishita Rao,24,798318,5,Lucknow,Human Resources,4.6
+406,Siddharth Nair,21,1079491,2,Lucknow,Management,2.8
+407,Nikhil Bhat,28,1794321,1,Kolkata,N/A,4.0
+408,Kabir Malhotra,51,379659,21,Delhi,Sales,2.5
+409,Ishita Rao,37,inf,7,Chennai,Engineering,3.2
+410,Varun Joshi,27,256319,0,Gurugram, I.T. ,2.8
+411,Mohit Arora,46,689930,12,Chennai,Engineering,4.6
+412,Rahul Sethi,31,1036544,1,,Management,3.7
+413,  rohan das  ,29,NaN,7,Mumbai,Engineering,4.7
+414,Simran Kaur,35,532502,10,Kochi,Support,4.2
+415,Siddharth Nair,56,668880,3,Lucknow,Information Technology,4.8
+416,Sara Khan,35,571876,17,Pune,Research,3.5
+417,NaN,22,542355,0,Pune,Management,2.6
+418,Sara Khan,50,1196737,21,Gurgaon,operations,2.6
+419,Sana Sheikh,35,912722,0,Hyderabad,operations,4.6
+420,Ananya Bose,47,512332,3,Ahmedabad,Marketing,3.0
+421,Siddharth Nair,58,1230102,7,Jaipur,Engineering,4.1
+422,Vivaan Shah,53,888103,11,Bangalore,Legal,4.3
+423,Rohan Das,36,1172797,8,Hyderabad,Management,4.9
+424,Aditya Jain,41,1060365,22,Lucknow,Support,3.0
+425,Nikhil Bhat,53,475385,34,Hyderabad,Research,4.3
+426,  yash thakur  ,39,551131,13,Kochi,it,2.8
+427,Ishita Rao,24,1131257,5,Kolkata,Marketing,4.4
+428,Mohit Arora,45,1049193,7,Noida,Support,4.5
+429,Simran Kaur,56,741427,3,Indore,Information Technology,3.1
+430,Kabir Malhotra,33,799993,48,Bengaluru,Engineering,5.0
+431,Vivaan Shah,37,-88945,0,Jaipur,Operations,4.3
+432,Sana Sheikh,41,541698,16,Bengaluru,Sales,3.8
+433,NaN,34,1013309,16,Kochi,Engineering,4.6
+434,NaN,41,671065,12,Pune,hr,3.1
+435,Diya Menon,33,665373,10,MUMBAI,Support,4.9
+436,Kriti Rao,34,1372515,13,  GURUGRAM  ,Research,4.8
+437,Varun Joshi,57,1180923,14,NaN,Marketing,3.5
+438,Ananya Bose,58,1173215,2,Hyderabad,hr,4.8
+439,Yash Thakur,51,1537766,10,Kolkata,Support,2.8
+440,NaN,44,758714,0,Gurugram,Support,3.9
+441,Vivaan Shah,43,1091324,6,Lucknow,Management,4.6
+442,Ira Mukherjee,56,632339,29,Kochi,Research,2.7
+443,Dev Patel,27,896380,4, mumbai ,Legal,4.8
+444,Sara Khan,48,698192,5,Hyderabad,Information Technology,3.1
+445,Akash Tiwari,52,791097,6,Lucknow,finance,4.0
+446,Rahul Sethi,22,inf,4, delhi ,Research,4.5
+447,Rahul Sethi,30,478210,5,Kolkata,Management,4.7
+448,Diya Menon,60,2370571,10,Bengaluru,Support,3.6
+449,Nisha Reddy,23,431282,50,Kochi,Sales,4.8
+450,Yash Thakur,38,384625,8,Kochi,Legal,3.9
+451,NaN,54,1418044,25,Gurgaon,Ops,4.7
+452,Ira Mukherjee,31,1159202,5,Indore,Legal,4.5
+453,Rahul Sethi,47,1057157,0,Delhi,Sales,2.8
+454,Kriti Rao,46,1059617,19,Lucknow,Legal,2.5
+455,Akash Tiwari,35,744965,13,Bengaluru,Legal,4.5
+456,Siddharth Nair,45,457869,12,MUMBAI,Other,2.5
+457,Simran Kaur,NaN,781930,1,Lucknow,Engineering,2.8
+458,Nikhil Bhat,54,516788,27,Noida,Sales,3.7
+459,Pooja Kulkarni,NaN,1282272,NaN,Chennai,hr,4.0
+460,Tara Kapoor,34,691727,10,Hyderabad,Management,2.8
+461,Diya Menon,34,476300,13,Noida,Support,3.9
+462,Diya Menon,28,628484,3,Noida,Engineering,4.2
+463,Vivaan Shah,45,"₹941,228",20,Noida,N/A,2.7
+464,  simran kaur  ,46,550058,19,NaN,Research,3.2
+465,Siddharth Nair,54,477160,18,DELHI,Sales,4.5
+466,Rahul Sethi,38,857568,12,Lucknow,Operations,3.5
+467,Aditya Jain,43,NaN,11,Kolkata,Marketing,4.0
+468,Akash Tiwari,42,567507,3,Chennai,Support,4.7
+469,Ananya Bose,50,578826,29,Gurgaon,Legal,2.6
+470,Sara Khan,54,852097,34,Indore, I.T. ,4.6
+471,Aditya Jain,57,338196,17,Indore,finance,4.2
+472,Ira Mukherjee,43,345837,55,MUMBAI,hr,4.8
+473,Siddharth Nair,57,505187,17, bangalore ,Engineering,-1
+474,Ananya Bose,46,666924,NaN,Noida,Research,2.9
+475,Karan Gill,60,889867,16,Kochi,finance,3.2
+476,Rahul Sethi,46,1688370,8,Bengaluru,Engineering,3.9
+477,Vivaan Shah,30,1202052,7, bangalore ,Information Technology,3.6
+478,Nisha Reddy,51,686843,6,Indore,Engineering,3.3
+479,Pooja Kulkarni,59,742196,12,Ahmedabad,Legal,4.1
+480,Vivaan Shah,45,432110,19,Jaipur,Marketing,4.1
+481,Varun Joshi,26,742402,2,Kolkata,operations,3.3
+482,Aarav Mehta,54,639899,28,Bengaluru,Management,3.0
+483,Yash Thakur,25,895666,7,DELHI,Support,2.6
+484,Siddharth Nair,99,475846,9,Lucknow,Engineering,2.8
+485,Mohit Arora,38,997960,17,Bengaluru,Engineering,4.9
+486,Rohan Das,43,1742506,NaN,Kolkata,Support,4.5
+487,Aisha Verma,39,706451,15, delhi ,Support,4.2
+488,Kriti Rao,56,935437,27,Kolkata,Management,2.9
+489,Sana Sheikh,60,1096252,17,Lucknow,Marketing,4.4
+490,Ishita Rao,NaN,601485,31,Hyderabad,Sales,NaN
+491,Tara Kapoor,26,848376,2,Unknown, I.T. ,3.0
+492,Diya Menon,24,755212,NaN,Mumbai,Management,3.9
+493,Nikhil Bhat,49,791393,15,Kolkata,IT,3.7
+494,Aisha Verma,23,490251,5,Kochi,Support,2.8
+495,Ananya Bose,NaN,inf,0,Noida,finance,3.2
+496,Simran Kaur,26,986311,3,Jaipur,finance,2.7
+497,Sana Sheikh,29,1666035,7,NaN,Sales,5.0
+498,Maya Iyer,37,1271143,1,Indore,Engineering,3.6
+499,Rohan Das,59,2451176,35, mumbai ,finance,3.8
+500,Kabir Malhotra,44,491780,24,Kolkata,Legal,3.3
+501,Siddharth Nair,41,1211784,13,Unknown,Research,2.8
+502,Mohit Arora,57,829573,24,NaN,Research,3.8
+503,Kriti Rao,26,"₹2,501,047",7, delhi ,Research,3.4
+504,Sara Khan,25,480827,3,MUMBAI,Support,2.8
+505,Ira Mukherjee,27,472589,9,Lucknow,operations,3.6
+506,Dev Patel,49,539372,22,Kochi,operations,5.0
+507,Yash Thakur,56,233207,16,Jaipur,Operations,3.6
+508,Mohit Arora,35,561666,6, delhi ,Ops,4.4
+509,Kabir Malhotra,58,494007,15,Chennai,Sales,4.5
+510,Kriti Rao,57,814675,6,Lucknow,Legal,3.3
+511,Aarav Mehta,28,905094,44, gurugram ,Research,4.0
+512,Sara Khan,46,2104781,14,Ahmedabad,Legal,3.8
+513,Mohit Arora,37,1264973,2,Kochi,Management,3.6
+514,Tara Kapoor,54,546085,15, mumbai ,Sales,3.2
+515,Sana Sheikh,22,457576,2,Hyderabad,finance,4.0
+516,NaN,26,983019,1,NaN, I.T. ,4.9
+517,Kriti Rao,34,362833,16,Kochi,Marketing,3.7
+518,  karan gill  ,24,NaN,2,Noida,Sales,4.2
+519,Yash Thakur,27,1434777,0,Gurugram,Marketing,4.7
+520,Sara Khan,33,579419,14,NaN,Support,2.6
+521,Varun Joshi,40,292320,7,Chennai,Support,4.5
+522,Yash Thakur,42,1579246,12,Bengaluru,Research,2.7
+523,Tanvi Shah,29,704209,9,Lucknow,Support,4.5
+524,Kriti Rao,57,1481591,10,Mumbai,Operations,3.9
+525,NaN,49,312042,17,Noida,Finance,3.0
+526,Vivaan Shah,22,539378,2,Indore,Human Resources,4.4
+527,Karan Gill,35,752166,1,Noida,Management,4.9
+528,Sara Khan,49,769632,31,Gurgaon,operations,3.6
+529,Siddharth Nair,55,585541,33,Indore,Research,4.5
+530,Ishita Rao,23,1056419,4,Kochi,Management,4.4
+531,Varun Joshi,24,416914,5,BANGALORE,Support,3.7
+532,Mohit Arora,41,693509,14,Bengaluru,Information Technology,3.6
+533,Kriti Rao,49,801300,45,Kochi,Human Resources,4.3
+534,Ishita Rao,30,995270,2,BANGALORE,finance,4.4
+535,Aisha Verma,60,1109274,16,Jaipur,IT,3.7
+536,Pooja Kulkarni,21,404042,1,Chennai,Support,-1
+537,Diya Menon,42,322566,2,Mumbai, I.T. ,3.5
+538,Yash Thakur,23,1514431,0,Hyderabad,Marketing,3.4
+539,Aditya Jain,42,900406,16,Kochi,Management,3.0
+540,Siddharth Nair,39,496908,13, gurugram ,Legal,3.3
+541,NaN,NaN,1760242,14,Kolkata,Legal,4.3
+542,NaN,47,799266,1,Hyderabad,Operations,3.9
+543,Kriti Rao,21,1434665,0,Hyderabad,Research,3.4
+544,Varun Joshi,51,778374,2,BANGALORE,Research,3.7
+545,Aarav Mehta,40,2329676,18,Hyderabad,Research,3.9
+546,Diya Menon,22,1969452,2,Lucknow,Management,3.8
+547,Sara Khan,23,654023,2, mumbai ,Management,3.7
+548,Siddharth Nair,26,1279772,7,Delhi,Support,4.5
+549,Yash Thakur,54,NaN,8,Indore,Sales,2.6
+550,NaN,50,1592118,2,Kochi,hr,4.4
+551,Ananya Bose,49,441141,7,Bangalore,Marketing,2.9
+552,Simran Kaur,39,NaN,18,  BANGALORE  ,Sales,2.7
+553,Mohit Arora,46,1342389,5,Ahmedabad,Legal,4.1
+554,Mohit Arora,50,285079,8,Gurgaon,HR,4.5
+555,Ira Mukherjee,60,391224,inf,Pune,operations,3.0
+556,Siddharth Nair,31,244324,4,Ahmedabad,Operations,3.9
+557,Diya Menon,58,646710,26,Ahmedabad,Sales,3.1
+558,Kabir Malhotra,42,1112896,17,BANGALORE,Sales,4.2
+559,Akash Tiwari,59,"₹1,713,630",6,Gurgaon,Research,4.0
+560,Maya Iyer,21,781195,1,BANGALORE,Research,3.6
+561,Simran Kaur,48,"₹1,836,857",22,MUMBAI,NaN,4.0
+562,Tara Kapoor,43,351081,3, gurugram ,Marketing,2.6
+563,Nisha Reddy,29,293892,3,Pune,Support,NaN
+564,Sana Sheikh,52,727433,27, mumbai ,finance,2.8
+565,Aarav Mehta,45,926402,11,BANGALORE,Sales,3.6
+566,Mohit Arora,57,736633,30,Mumbai,Operations,4.0
+567,Ira Mukherjee,60,240562,5,Jaipur,Sales,4.1
+568,Rahul Sethi,21,714124,3,Kochi,Other,4.8
+569,Diya Menon,57,365993,inf,Lucknow,IT,3.7
+570,NaN,38,1083978,8,Ahmedabad,finance,3.2
+571,Tanvi Shah,37,917545,7,Bangalore,Engineering,4.5
+572,Diya Menon,45,447259,7,Jaipur,Research,4.3
+573,Nikhil Bhat,46,565350,15,Jaipur,Marketing,4.4
+574,Siddharth Nair,39,418847,14,Lucknow,Management,3.3
+575,Karan Gill,38,724585,10,Chennai,Marketing,4.5
+576,Ira Mukherjee,NaN,1268260,21,Hyderabad,Finance,3.9
+577,Simran Kaur,33,436122,1,Ahmedabad,it,2.7
+578,Maya Iyer,57,989597,11,Indore,hr,3.0
+579,Nikhil Bhat,41,"₹560,277",8,Noida,Finance,2.7
+580,Vivaan Shah,33,484924,12,Lucknow, FINANCE ,3.7
+581,Vivaan Shah,57,707124,16,DELHI,Engineering,4.7
+582,Kriti Rao,53,424405,NaN,Pune,Engineering,3.5
+583,Yash Thakur,57,553115,34,Hyderabad,Operations,4.2
+584,Yash Thakur,39,388091,20,Bengaluru,Sales,3.9
+585,Rahul Sethi,33,2209832,4,Kolkata,it,2.6
+586,Kriti Rao,22,764688,0,Delhi,operations,3.3
+587,Aisha Verma,58,-44219,NaN,DELHI,HR,4.3
+588,Kabir Malhotra,27,843670,7,Bangalore,Legal,4.6
+589,Vivaan Shah,46,705066,10,Lucknow,hr,3.9
+590,  sara khan  ,47,664171,5,Kochi,NaN,2.9
+591,Rahul Sethi,21,1051386,0, mumbai ,finance,4.3
+592,Diya Menon,36,1137630,5,Indore,Legal,2.6
+593,Tanvi Shah,33,560202,3, MUMBAI ,Support,4.0
+594,Ishita Rao,51,546411,31,Bangalore, FINANCE ,4.2
+595,Aisha Verma,24,644706,4,Bangalore,Finance,4.5
+596,Tara Kapoor,28,211455,5,Mumbai,Sales,3.1
+597,Kriti Rao,50,325941,11,,Management,2.8
+598,Sara Khan,50,1590580,29, bangalore ,Management,4.4
+599,Aditya Jain,26,1853452,6,Jaipur,Support,4.7
+600,Aarav Mehta,58,653997,14,,Legal,4.8
+601,NaN,27,1029861,7,Kolkata,Engineering,2.7
+602,Rahul Sethi,51,890035,19,Indore, FINANCE ,3.6
+603,Mohit Arora,50,4078390,0, mumbai ,Research,3.5
+604,Ira Mukherjee,26,1388305,5,Kochi, I.T. ,4.9
+605,Ananya Bose,25,699047,3,Hyderabad, FINANCE ,3.1
+606,  ishita rao  ,43,443423,8,Lucknow,Support,3.6
+607,Ira Mukherjee,55,309986,18,Ahmedabad,Engineering,3.4
+608,Ananya Bose,32,838804,4,MUMBAI,HR,2.9
+609,Varun Joshi,29,494763,7,Pune,Operations,3.6
+610,Rahul Sethi,42,343035,20,Noida,Research,3.3
+611,Nikhil Bhat,37,525556,7,Hyderabad,Engineering,4.9
+612,Sara Khan,32,413733,2,Noida,Research,2.9
+613,Diya Menon,41,1896947,11,Hyderabad, FINANCE ,3.6
+614,Maya Iyer,21,1218011,2,Indore,Research,3.2
+615,Ishita Rao,42,NaN,22,Indore,HR,3.7
+616,Sana Sheikh,59,NaN,41,Ahmedabad,Sales,3.8
+617,Simran Kaur,53,782603,25,Jaipur,Sales,3.3
+618,Rohan Das,21,467017,2,Hyderabad,Ops,3.3
+619,Simran Kaur,48,1733315,23,Bangalore,Management,4.6
+620,Karan Gill,45,1008756,2,Pune,Information Technology,4.1
+621,Aisha Verma,52,423938,2, gurugram ,Marketing,4.0
+622,Aisha Verma,28,NaN,10,Chennai,Research,3.5
+623,Karan Gill,44,463350,18,Ahmedabad,Engineering,3.6
+624,Mohit Arora,31,350560,9,Bengaluru, I.T. ,3.3
+625,Simran Kaur,25,1248216,3,Bengaluru,Research,4.4
+626,Aarav Mehta,27,2143622,8,Hyderabad,Legal,4.6
+627,Simran Kaur,53,347533,14,Noida,Sales,4.7
+628,Maya Iyer,25,1022193,1,DELHI,finance,3.7
+629,Mohit Arora,28,524381,3,Gurugram,finance,4.2
+630,Ira Mukherjee,48,573727,49,MUMBAI,Sales,2.6
+631,NaN,59,541453,13,Kolkata,Legal,3.0
+632,Akash Tiwari,NaN,466322,15,Ahmedabad,Support,2.7
+633,Nisha Reddy,27,770284,3, gurugram ,Support,4.3
+634,Ananya Bose,35,474874,13,Noida,hr,5.0
+635,Maya Iyer,28,870288,6,Jaipur,Marketing,4.0
+636,Aisha Verma,51,729560,23,DELHI,Finance,5.0
+637,Simran Kaur,31,657636,1,Kolkata,operations,3.3
+638,Yash Thakur,46,455280,11,Lucknow,Engineering,4.0
+639,Kabir Malhotra,29,546125,0,Indore,hr,2.6
+640,Aisha Verma,25,1136306,7,Kolkata,Engineering,Not Rated
+641,Rohan Das,99,987896,6,Hyderabad,Engineering,4.6
+642,Rahul Sethi,40,438087,22,Jaipur,Management,4.4
+643,Simran Kaur,46,792114,8,Ahmedabad,Engineering,4.9
+644,Tara Kapoor,58,1133806,1,Hyderabad,Research,3.5
+645,  pooja kulkarni  ,25,299435,4,Hyderabad,NaN,2.9
+646,Rahul Sethi,22,1011228,2,Ahmedabad,Management,3.5
+647,Aditya Jain,31,520937,9,Hyderabad,Marketing,4.9
+648,Kabir Malhotra,57,1026492,25,Ahmedabad,Sales,4.4
+649,Siddharth Nair,43,492887,25,Lucknow,hr,4.6
+650,Tanvi Shah,32,277935,14,Lucknow,it,4.3
+651,Siddharth Nair,60,306410,27,Indore,Legal,4.1
+652,Varun Joshi,25,770099,3,Chennai,N/A,4.6
+653,Aditya Jain,56,865165,27,Lucknow,Management,4.8
+654,Dev Patel,52,456094,1, gurugram , I.T. ,4.7
+655,Ananya Bose,29,1065606,3,Ahmedabad,Human Resources,4.3
+656,Kriti Rao,41,300737,10,Indore,Legal,3.5
+657,Ananya Bose,58,723231,3,Kochi,Engineering,3.4
+658,Simran Kaur,44,385296,26,Delhi,Marketing,4.1
+659,Pooja Kulkarni,40,524037,20,Noida,Operations,4.2
+660,Rohan Das,36,769809,9, gurugram ,Sales,4.7
+661,Tara Kapoor,52,467241,30,Gurugram,Management,3.3
+662,Varun Joshi,50,607023,1,Lucknow,Information Technology,4.1
+663,Dev Patel,54,1304446,8,Lucknow,Legal,3.5
+664,Yash Thakur,26,546089,6,Bengaluru,Operations,3.5
+665,Karan Gill,31,1187616,0,NaN,Management,3.6
+666,Aditya Jain,50,402918,31,Kolkata,hr,4.3
+667,Aarav Mehta,33,1003717,13,Pune,finance,4.5
+668,Aditya Jain,51,1657284,8,Indore,Ops,3.5
+669,Simran Kaur,51,NaN,22,Lucknow,Legal,4.9
+670,Diya Menon,29,483852,8,Ahmedabad,Information Technology,2.9
+671,Karan Gill,23,1030153,1, gurugram ,Engineering,4.9
+672,Aisha Verma,48,670751,28,Hyderabad,Finance,4.3
+673,  ananya bose  ,51,919843,16,Indore,finance,3.7
+674,Diya Menon,28,538012,5,Kolkata,HR,NaN
+675,Aisha Verma,57,786582,11,MUMBAI,Management,3.1
+676,Akash Tiwari,27,688455,5,DELHI, FINANCE ,2.7
+677,Ishita Rao,49,1425607,20, bangalore ,Legal,3.0
+678,Yash Thakur,46,862646,2,Gurgaon, I.T. ,3.0
+679,Nisha Reddy,59,903029,8,Lucknow,Ops,2.7
+680,Kabir Malhotra,44,597970,19,Pune,Finance,4.1
+681,Sana Sheikh,54,573575,5,Jaipur,Marketing,3.6
+682,Siddharth Nair,24,591206,4, delhi ,hr,3.8
+683,  akash tiwari  ,28,931710,10,BANGALORE,Engineering,4.5
+684,Kriti Rao,37,594982,NaN,Kolkata,NaN,3.0
+685,Aisha Verma,50,879584,25,Indore,Research,4.0
+686,Akash Tiwari,26,2348527,2,Delhi, FINANCE ,3.0
+687,Vivaan Shah,55,1210987,12,Chennai,hr,NaN
+688,Akash Tiwari,49,626883,15,Chennai,Sales,3.9
+689,Yash Thakur,58,1452063,38,Chennai,Support,2.6
+690,Kabir Malhotra,54,599221,1,Ahmedabad,Management,3.3
+691,Aisha Verma,48,244472,0,Chennai,finance,4.3
+692,Tara Kapoor,50,430792,8,Indore,Marketing,4.3
+693,Aditya Jain,39,268040,2,Jaipur,Research,2.8
+694,Diya Menon,22,NaN,2,Hyderabad,Marketing,4.2
+695,  nikhil bhat  ,35,757636,15,Hyderabad,Marketing,4.5
+696,Ananya Bose,24,1885811,3, gurugram ,Engineering,4.4
+697,Rohan Das,34,897742,11,Indore, FINANCE ,3.2
+698,Aisha Verma,47,664854,24,Kolkata, I.T. ,4.6
+699,Tara Kapoor,54,1183517,26,BANGALORE,Sales,4.5
+700,Nikhil Bhat,54,inf,4,Hyderabad,HR,3.3
+701,Mohit Arora,54,853769,18,NaN,Management,4.7
+702,Pooja Kulkarni,30,1146018,11,Jaipur,Management,4.1
+703,Kriti Rao,40,332570,2,Kochi,it,3.3
+704,Akash Tiwari,22,1406891,0, AHMEDABAD ,Support,3.1
+705,Ananya Bose,43,903473,3,Noida,Information Technology,4.1
+706,Sana Sheikh,55,596849,14,Chennai,Ops,3.2
+707,Akash Tiwari,44,1062206,14,BANGALORE,HR,4.3
+708,Aisha Verma,56,2614829,33, gurugram ,Management,3.2
+709,Siddharth Nair,29,NaN,7,Bangalore,Engineering,4.9
+710,Ishita Rao,47,859709,3,Hyderabad,Human Resources,3.9
+711,Aditya Jain,58,582555,26,Chennai,it,4.7
+712,Akash Tiwari,57,469965,28,Noida,Ops,3.4
+713,Yash Thakur,41,1184123,2,Lucknow,Legal,4.1
+714,Nikhil Bhat,31,468355,11,Ahmedabad, I.T. ,4.1
+715,Aarav Mehta,57,780109,NaN,Noida,Sales,3.7
+716,Dev Patel,58,576722,28,Noida,NaN,3.8
+717,Pooja Kulkarni,45,976048,8,Mumbai,hr,4.9
+718,Yash Thakur,41,901073,5,Indore,IT,2.6
+719,Siddharth Nair,59,"₹1,327,058",37,Jaipur,Sales,3.8
+720,Ira Mukherjee,35,566549,0,Kochi,Marketing,4.9
+721,Diya Menon,53,646544,13,NaN,Finance,3.9
+722,Aisha Verma,39,437796,20, delhi , FINANCE ,2.7
+723,Kabir Malhotra,31,587403,11,Ahmedabad,Support,2.7
+724,Nikhil Bhat,41,922962,21,Lucknow,Ops,NaN
+725,Aarav Mehta,29,1137305,10,Ahmedabad,it,3.7
+726,Nisha Reddy,25,451638,0,Jaipur,Research,4.2
+727,NaN,28,1209976,7,Kolkata,Ops,3.6
+728,Aisha Verma,35,1580780,7,Hyderabad,Engineering,2.6
+729,Ira Mukherjee,57,941488,32,Bengaluru,Engineering,3.9
+730,Mohit Arora,38,2105505,6,DELHI,Research,5.0
+731,Tara Kapoor,24,490041,6, PUNE ,operations,4.6
+732,Aditya Jain,47,378234,17,Hyderabad,Engineering,2.5
+733,Varun Joshi,36,281963,6,Hyderabad, FINANCE ,3.3
+734,Akash Tiwari,27,1707691,7,Hyderabad,Sales,4.6
+735,Yash Thakur,58,1074890,7, delhi ,Human Resources,4.8
+736,Yash Thakur,24,727418,4,Chennai,IT,4.6
+737,Varun Joshi,48,874853,28,Ahmedabad,Legal,2.8
+738,Karan Gill,25,403854,3, bangalore ,Legal,4.1
+739,Rahul Sethi,48,2879110,16,Noida,Research,NaN
+740,Akash Tiwari,58,805243,9,Kolkata,IT,3.8
+741,Simran Kaur,50,796510,21,Ahmedabad,Legal,4.9
+742,Aisha Verma,35,1117942,7,Ahmedabad,Engineering,3.0
+743,Ananya Bose,44,977138,0, HYDERABAD ,,2.6
+744,Sara Khan,35,848278,8,Hyderabad,Finance,4.6
+745,Nisha Reddy,28,485564,5,Chennai,Sales,3.6
+746,Aditya Jain,25,972024,1, BANGALORE , FINANCE ,4.5
+747,Varun Joshi,55,2111569,18,Hyderabad,finance,3.1
+748,Varun Joshi,60,1571921,4,Kochi, FINANCE ,3.5
+749,Sana Sheikh,51,1801411,17,Pune,Legal,4.1
+750,Pooja Kulkarni,45,566175,18, GURUGRAM ,Finance,3.4
+751,Aisha Verma,49,435193,29,Pune,Management,3.4
+752,Karan Gill,53,699867,46,Lucknow,Support,2.7
+753,NaN,38,773342,6, bangalore ,Legal,5.0
+754,Vivaan Shah,21,1369058,3,Kochi,Research,5.0
+755,Tanvi Shah,50,295662,29,Noida,,2.7
+756,Akash Tiwari,29,1739452,4,Jaipur, I.T. ,4.5
+757,Dev Patel,22,687573,4,BANGALORE,Information Technology,2.9
+758,Diya Menon,0,593055,2,Mumbai, FINANCE ,4.2
+759,Diya Menon,25,429841,7,Hyderabad, I.T. ,3.8
+760,Mohit Arora,34,301841,4,Chennai,Sales,3.6
+761,Yash Thakur,33,1179465,0,Jaipur, FINANCE ,2.7
+762,Mohit Arora,39,780861,20,Hyderabad,Engineering,4.3
+763,Rahul Sethi,48,inf,14,Lucknow,Management,3.0
+764,Pooja Kulkarni,25,367888,3,Pune,Engineering,5.0
+765,Varun Joshi,34,623526,16,NaN,Information Technology,2.6
+766,Kabir Malhotra,41,1878135,21,Jaipur,Engineering,3.7
+767,Pooja Kulkarni,22,650211,4,BANGALORE,HR,6
+768,Ira Mukherjee,49,328108,3, NOIDA ,NaN,3.8
+769,NaN,NaN,655182,7,Kolkata,operations,3.0
+770,Ananya Bose,31,645532,11, delhi ,finance,3.5
+771,Dev Patel,43,180000,10,Delhi,finance,3.5
+772,Ananya Bose,47,727934,9,Jaipur,Legal,5.0
+773,Nikhil Bhat,45,660541,21,Hyderabad, FINANCE ,2.9
+774,NaN,35,1099913,16,Indore,Legal,5.0
+775,Yash Thakur,29,2073511,5,Chennai,Engineering,3.0
+776,Siddharth Nair,38,1393653,10,Noida,Research,4.4
+777,Mohit Arora,34,646895,1,Kolkata,NaN,4.5
+778,Aditya Jain,25,408088,3,Lucknow,it,5.0
+779,Simran Kaur,40,3088439,5,Kolkata,Sales,3.6
+780,Tara Kapoor,44,774829,NaN,BANGALORE,Management,3.7
+781,Diya Menon,40,755767,19, bangalore ,Support,3.9
+782,Siddharth Nair,33,740114,4,DELHI,Sales,2.5
+783,Ananya Bose,58,836327,4, delhi ,Management,5.0
+784,Tara Kapoor,-3,692754,23,Lucknow,it,3.5
+785,Ira Mukherjee,NaN,547060,9,Kolkata,Marketing,4.0
+786,Tara Kapoor,26,555184,8,Pune,Sales,2.9
+787,Nisha Reddy,26,736610,1,Ahmedabad,NaN,4.4
+788,Tara Kapoor,52,556234,0,MUMBAI,hr,4.4
+789,Aditya Jain,28,506745,7,Gurugram,Legal,3.0
+790,  ananya bose  ,0,795212,2,Chennai,hr,2.7
+791,Aarav Mehta,21,651863,0,Kolkata,hr,3.8
+792,Nisha Reddy,44,1715173,21,Hyderabad,NaN,4.5
+793,Tanvi Shah,46,180000,23,DELHI,finance,4.0
+794,Varun Joshi,33,1367038,0,Gurgaon,Research,3.3
+795,Tanvi Shah,26,1488345,5,Jaipur,Management,5.0
+796,Maya Iyer,53,239776,2,Jaipur, FINANCE ,4.5
+797,Mohit Arora,36,NaN,6,Noida,Finance,4.9
+798,Pooja Kulkarni,37,611417,15,MUMBAI,Research,4.2
+799,Pooja Kulkarni,42,345828,12,Lucknow,Management,4.1
+800,Tanvi Shah,58,NaN,12,Ahmedabad,hr,3.4
+801,Ira Mukherjee,41,407180,11,Noida,Research,2.8
+802,Maya Iyer,35,1966129,15,Jaipur,Research,2.9
+803,Aditya Jain,28,1254755,4,Jaipur,Legal,4.1
+804,Yash Thakur,35,NaN,1,Gurgaon, FINANCE ,3.7
+805,Maya Iyer,46,1115427,12,Kochi,Human Resources,4.3
+806,Rahul Sethi,24,403063,6,Jaipur,Marketing,4.1
+807,Tanvi Shah,21,562047,2, MUMBAI ,Legal,4.2
+808,Tara Kapoor,24,981644,inf,Lucknow,Support,3.3
+809,Sana Sheikh,32,382949,10,Noida,Management,4.2
+810,Varun Joshi,21,1110118,0,MUMBAI,Human Resources,2.8
+811,Rahul Sethi,45,657138,15,Indore,Research,3.6
+812,  aisha verma  ,46,610282,17,Noida,Support,4.5
+813,Pooja Kulkarni,28,inf,2,Indore,Legal,2.9
+814,Pooja Kulkarni,23,NaN,0,Kochi,HR,3.2
+815,Dev Patel,55,614950,28,Ahmedabad, FINANCE ,3.7
+816,Aditya Jain,23,1418995,1,Chennai,Finance,4.6
+817,Karan Gill,45,413843,20,Pune, FINANCE ,3.6
+818,Siddharth Nair,33,1052409,11,Lucknow,Other,4.1
+819,Tara Kapoor,38,1039275,3,Mumbai,Support,4.2
+820,Sana Sheikh,27,632590,6,Pune,Sales,4.9
+821,Ishita Rao,57,897350,18,Chennai,Support,4.0
+822,Aarav Mehta,59,376892,25,Ahmedabad,Engineering,2.8
+823,Mohit Arora,44,1246740,22,Lucknow,Sales,4.0
+824,Maya Iyer,35,677477,9,Gurgaon,Research,2.7
+825,Aarav Mehta,26,562603,4,Jaipur,Support,4.5
+826,NaN,55,1335456,7,DELHI,Management,4.0
+827,Ira Mukherjee,54,509120,2,Jaipur,Legal,4.9
+828,Ananya Bose,24,345647,3,Pune,Engineering,2.9
+829,Yash Thakur,37,318597,6,Indore,it,4.1
+830,Dev Patel,52,1046680,3,NaN,operations,4.0
+831,Aisha Verma,54,370864,32,Pune,Finance,2.8
+832,Diya Menon,38,NaN,3,Lucknow,Engineering,4.6
+833,Ishita Rao,29,238653,6,Indore,Management,3.3
+834,Kriti Rao,29,1906690,5,NaN,Management,4.3
+835,NaN,36,842297,1, gurugram ,Research,3.4
+836,Karan Gill,32,711148,3,Noida,Marketing,2.8
+837,Varun Joshi,53,inf,11,Gurugram,Sales,4.0
+838,Mohit Arora,26,934113,0,Pune,Management,3.8
+839,Sara Khan,38,inf,11,Hyderabad,Marketing,4.3
+840,Aisha Verma,59,1375935,6, bangalore ,Management,3.1
+841,Sara Khan,44,798630,23,Kochi,Legal,4.0
+842,Ananya Bose,58,814634,12,Indore,Sales,3.6
+843,Karan Gill,23,614056,1,Pune,Sales,3.9
+844,Siddharth Nair,28,726873,6,Jaipur,HR,3.5
+845,Siddharth Nair,33,888348,12,Lucknow,Engineering,3.8
+846,Mohit Arora,32,292797,0,Ahmedabad,Finance,3.0
+847,  pooja kulkarni  ,38,357298,17,Bengaluru,hr,3.1
+848,Nisha Reddy,36,1128752,6,MUMBAI,Support,2.5
+849,Aarav Mehta,60,823900,NaN, delhi ,Operations,4.1
+850,Varun Joshi,58,677820,6,Lucknow,Management,3.1
+851,Tara Kapoor,46,757642,4,Kolkata,Engineering,4.3
+852,Diya Menon,52,907998,11,Chennai,Research,2.6
+853,Sana Sheikh,46,NaN,3,Bangalore,Support,4.3
+854,Simran Kaur,NaN,488825,2,Bangalore,Marketing,4.8
+855,Maya Iyer,29,"₹835,297",7,Jaipur,Legal,4.5
+856,Akash Tiwari,27,NaN,8, mumbai ,Marketing,3.8
+857,Ananya Bose,45,938809,21,Jaipur,HR,2.9
+858,Dev Patel,23,294021,4,Bengaluru, FINANCE ,3.6
+859,Sana Sheikh,NaN,1320953,23,Noida,Marketing,4.8
+860,Kriti Rao,51,972628,4,Ahmedabad,hr,3.6
+861,Varun Joshi,47,863409,19,Hyderabad,Research,2.8
+862,Sana Sheikh,26,1287623,NaN,Ahmedabad,NaN,4.4
+863,Tanvi Shah,29,1874475,1,Hyderabad,it,3.4
+864,Mohit Arora,24,1310254,5,Mumbai,finance,4.9
+865,NaN,59,272487,10,Bengaluru,IT,3.4
+866,Sana Sheikh,NaN,371038,15,Indore,Management,3.3
+867,Rohan Das,31,531882,0, gurugram ,Management,3.6
+868,Yash Thakur,26,760840,8,Bangalore,Management,4.4
+869,  diya menon  ,41,997034,20,Pune,Research,4.6
+870,Ananya Bose,42,503162,0,Chennai,Sales,-1
+871,Ishita Rao,26,NaN,0,Noida,Legal,3.7
+872,Ananya Bose,46,495027,23,NaN,operations,4.3
+873,Kabir Malhotra,23,535787,2,Bangalore, FINANCE ,4.2
+874,Sana Sheikh,59,345989,41, NOIDA ,Support,3.4
+875,Vivaan Shah,36,451373,NaN,Ahmedabad,Legal,2.7
+876,Maya Iyer,26,356611,7,Jaipur,HR,3.3
+877,  rahul sethi  ,37,438492,14,BANGALORE,Research,4.8
+878,Siddharth Nair,60,inf,20,  MUMBAI  ,operations,4.2
+879,Yash Thakur,56,444924,0,Gurugram, FINANCE ,2.8
+880,Yash Thakur,50,3190341,6,BANGALORE,HR,4.3
+881,Vivaan Shah,99,983775,2,Bengaluru,Support,4.9
+882,Nikhil Bhat,34,830255,1, gurugram ,Sales,2.6
+883,Karan Gill,49,467769,26,Kolkata,Support,4.2
+884,Diya Menon,47,1102398,15,Kochi,Engineering,4.2
+885,Dev Patel,33,546466,2,Ahmedabad,NaN,4.0
+886,Ira Mukherjee,NaN,802056,7, mumbai ,operations,4.5
+887,Tara Kapoor,27,3065971,0,Indore,Sales,4.9
+888,Maya Iyer,21,711403,2,DELHI,Operations,3.3
+889,Diya Menon,42,1411168,3,Jaipur, FINANCE ,3.6
+890,NaN,60,509447,6,Noida,Human Resources,4.6
+891,Aditya Jain,53,735705,2,Chennai,Research,4.6
+892,NaN,50,1986269,26,Indore,Research,4.5
+893,NaN,47,531254,21,Delhi,Sales,4.8
+894,Aditya Jain,57,-122486,27,Kochi,Sales,4.9
+895,Mohit Arora,41,1106920,16,Pune,Finance,3.1
+896,Aarav Mehta,41,550439,6,MUMBAI,Other,2.6
+897,Sara Khan,50,1061987,22,Kolkata,finance,4.1
+898,Rahul Sethi,26,1280464,2,Delhi,Research,4.1
+899,NaN,44,1055815,26,Pune,Sales,2.8
+900,Diya Menon,49,NaN,10,Chennai, FINANCE ,2.5
+901,Ananya Bose,55,502777,0,Kochi,Finance,4.4
+902,Mohit Arora,22,654543,2,Kolkata,Finance,2.7
+903,Karan Gill,52,719916,27,Pune,Support,4.8
+904,Rohan Das,40,1055154,5,Indore,Sales,3.7
+905,Ishita Rao,44,827003,20,Jaipur,Human Resources,2.9
+906,Nisha Reddy,28,359830,2,Pune,Operations,NaN
+907,Sara Khan,42,924434,6,Ahmedabad,Engineering,4.5
+908,Akash Tiwari,25,1049317,6,Noida,Research,3.6
+909,Rahul Sethi,31,1020408,9,Ahmedabad,Operations,3.5
+910,NaN,46,1358997,1,Kochi,Support,2.6
+911,Yash Thakur,26,1186461,8,Jaipur,operations,4.0
+912,Ananya Bose,22,965476,1,Gurgaon,Information Technology,NaN
+913,Maya Iyer,24,721608,2,Mumbai, I.T. ,2.6
+914,Tanvi Shah,29,300829,5,Noida,finance,4.0
+915,Mohit Arora,51,949906,14,Chennai,HR,4.4
+916,Rohan Das,52,840755,3, delhi ,Sales,4.2
+917,Siddharth Nair,40,870825,22,Lucknow,Engineering,2.9
+918,Ira Mukherjee,46,371616,6,Chennai,hr,NaN
+919,Siddharth Nair,50,413845,11, delhi ,Marketing,3.7
+920,Ishita Rao,42,1338503,1,Chennai,Engineering,3.4
+921,Varun Joshi,52,-19355,33,Mumbai,Management,4.2
+922,Kriti Rao,60,1091053,25,Pune,Management,2.8
+923,Mohit Arora,39,761772,0,BANGALORE,Human Resources,3.8
+924,Aarav Mehta,30,762375,0,Jaipur,Research,3.6
+925,Ananya Bose,58,1256555,0,Gurugram,Engineering,3.1
+926,Rohan Das,27,564674,1,Noida,Marketing,4.3
+927,Tanvi Shah,40,790716,22,Kochi,Ops,4.4
+928,Kriti Rao,30,581622,5,DELHI,Engineering,3.1
+929,Ira Mukherjee,55,590577,28, bangalore ,Support,3.2
+930,Rahul Sethi,42,632720,19,Pune,hr,4.5
+931,Maya Iyer,NaN,inf,35,Bangalore,Research,3.3
+932,Karan Gill,48,576376,11,Gurugram,Research,2.5
+933,Kabir Malhotra,-3,1496282,4,Pune,Sales,4.0
+934,Tara Kapoor,37,458536,9,Chennai,Legal,2.9
+935,Varun Joshi,40,676744,9,Chennai,hr,3.9
+936,NaN,43,588879,14,Pune,operations,3.7
+937,Pooja Kulkarni,36,-112933,18,Hyderabad,Support,2.8
+938,Akash Tiwari,54,835623,29,MUMBAI,IT,2.6
+939,Kriti Rao,53,1322908,3,Kochi,Sales,2.9
+940,NaN,21,331296,3,Indore,Legal,3.0
+941,Aisha Verma,49,868659,25,Mumbai,it,3.2
+942,Sara Khan,22,1223376,1,Gurugram, FINANCE ,4.4
+943,Rohan Das,38,NaN,12,Indore,NaN,4.5
+944,Rohan Das,60,1347609,28,Hyderabad,Information Technology,4.9
+945,Nisha Reddy,45,564287,16, bangalore ,hr,4.1
+946,Rahul Sethi,51,1628173,24,Ahmedabad,Engineering,4.1
+947,Tanvi Shah,58,2655709,39,MUMBAI,Management,2.6
+948,Nikhil Bhat,36,614317,42,Indore,finance,4.7
+949,Yash Thakur,22,587012,1,Mumbai,Ops,4.2
+950,Ira Mukherjee,54,1668090,12,Ahmedabad,HR,2.6
+951,Akash Tiwari,32,1787973,10,Kochi,Research,3.7
+952,Rahul Sethi,49,562561,27,Pune,Research,4.7
+953,Kabir Malhotra,35,595243,9,Pune,Marketing,4.3
+954,Ananya Bose,40,642323,inf,DELHI,Legal,3.9
+955,Dev Patel,24,358033,1,Kochi,Sales,4.5
+956,Simran Kaur,23,452512,2,Pune,HR,4.0
+957,NaN,43,431728,13,Chennai,Engineering,4.5
+958,Yash Thakur,22,491658,4,DELHI,Engineering,3.5
+959,Sara Khan,NaN,735828,6,Pune,Operations,4.8
+960,  rohan das  ,21,853112,1,Mumbai, I.T. ,2.6
+961,Pooja Kulkarni,28,1759611,10,Mumbai,hr,3.1
+962,Karan Gill,56,433104,18,Kolkata,Research,3.8
+963,Sara Khan,26,1288778,3,Unknown, FINANCE ,4.9
+964,Karan Gill,50,666726,7,Jaipur, I.T. ,NaN
+965,Yash Thakur,45,729871,inf,Delhi,Engineering,3.1
+966,Dev Patel,42,1087051,8,Kolkata,Legal,4.4
+967,Pooja Kulkarni,56,404469,24,Chennai,Research,4.6
+968,Karan Gill,36,925559,4,N/A,IT,4.5
+969,Dev Patel,59,NaN,NaN,N/A,hr,3.9
+970,Karan Gill,34,983307,13,Ahmedabad, I.T. ,4.8
+971,Ananya Bose,32,879291,2,Lucknow,Legal,2.6
+972,Tanvi Shah,37,2894270,8,Lucknow, I.T. ,4.6
+973,Ira Mukherjee,34,528116,10,Hyderabad,Legal,4.6
+974,Maya Iyer,47,inf,28,Hyderabad,Other,3.7
+975,Nisha Reddy,41,532373,16,Noida,Support,4.0
+976,Varun Joshi,25,552559,3,Kochi,Legal,5.0
+977,Akash Tiwari,54,528218,33,Hyderabad,Engineering,3.2
+978,Tara Kapoor,28,1442354,3,Indore,Engineering,4.9
+979,Vivaan Shah,47,1638195,7, gurugram ,Legal,4.6
+980,Vivaan Shah,28,547938,1,Pune,NaN,3.8
+981,NaN,37,474507,17,Indore,Engineering,2.8
+982,Sara Khan,48,971996,11,Pune, FINANCE ,4.2
+983,Kriti Rao,25,553549,5,Pune,Engineering,4.1
+984,Nisha Reddy,53,1062293,5,DELHI, FINANCE ,4.0
+985,Siddharth Nair,52,838555,21, AHMEDABAD ,Information Technology,3.8
+986,Simran Kaur,34,325842,13,Chennai,Support,3.9
+987,Vivaan Shah,37,1756715,inf,Kolkata,HR,4.2
+988,Nisha Reddy,33,2013854,0,Gurugram,Engineering,4.6
+989,Tanvi Shah,28,535413,7,Jaipur,Management,3.2
+990,Rohan Das,25,605974,5,Kochi,,3.3
+991,  akash tiwari  ,54,NaN,20, gurugram ,Sales,3.9
+992,Kriti Rao,37,901467,15,Jaipur,finance,NaN
+993,  diya menon  ,25,1077363,7,Ahmedabad,Support,3.0
+994,Maya Iyer,32,2265805,14, gurugram ,Marketing,3.1
+995,Tara Kapoor,39,680448,13,Hyderabad,Engineering,3.1
+996,Aarav Mehta,51,483479,31,Pune,Legal,4.2
+997,Yash Thakur,41,351232,13,Noida,Management,3.6
+998,Ananya Bose,35,501729,5,NaN,Support,4.4
+999,  kabir malhotra  ,26,736458,5,Noida,Ops,4.4
+1000,Pooja Kulkarni,NaN,2012393,5,Hyderabad,Ops,3.5
+1001,Varun Joshi,23,564187,1,Chennai,Marketing,2.6
+1002,NaN,38,848234,2,MUMBAI,hr,3.8
+1003,Aarav Mehta,59,743256,19,Pune,operations,3.8
+1004,Mohit Arora,47,NaN,17,Jaipur,Marketing,3.2
+1005,Yash Thakur,27,3010574,7,Ahmedabad,Sales,4.9
+1006,Aisha Verma,26,560088,1,Bengaluru,Support,3.0
+1007,Akash Tiwari,52,572997,16,NaN,Management,4.4
+1008,Sara Khan,52,1331899,34,Hyderabad,Engineering,4.9
+1009,Siddharth Nair,25,1091287,6,Noida, FINANCE ,2.5
+1010,NaN,54,2070949,31,Indore,finance,4.7
+1011,Siddharth Nair,44,1034045,18,Bengaluru,Research,2.9
+1012,Aarav Mehta,29,615516,2,NaN,Support,4.6
+1013,Simran Kaur,27,1037877,8,Hyderabad,Engineering,2.7
+1014,Nisha Reddy,38,1380029,9,Ahmedabad,Management,4.3
+1015,Vivaan Shah,34,1177723,8,Chennai, FINANCE ,3.9
+1016,Sana Sheikh,60,991356,42,Kolkata,Engineering,NaN
+1017,Tara Kapoor,25,1348494,0,Kochi, FINANCE ,4.5
+1018,Simran Kaur,43,1426794,9,Hyderabad,Support,3.8
+1019,Tara Kapoor,-3,1604007,16,MUMBAI,Research,3.9
+1020,Aarav Mehta,33,1071552,12,Bengaluru,operations,4.8
+1021,  aisha verma  ,21,684137,2,Lucknow,Information Technology,3.2
+1022,  tanvi shah  ,99,813028,29,Bangalore,Engineering,3.7
+1023,Dev Patel,28,1456298,0,Lucknow,NaN,4.3
+1024,NaN,41,478548,22,Ahmedabad, FINANCE ,4.3
+1025,Ishita Rao,30,918593,11, mumbai ,Marketing,2.9
+1026,Akash Tiwari,56,604098,22,Hyderabad,Human Resources,3.7
+1027,Rohan Das,22,761951,1,Kolkata,IT,4.1
+1028,Diya Menon,29,1515077,4,Pune, I.T. ,4.3
+1029,Nisha Reddy,49,833120,16,Jaipur,hr,3.4
+1030,Tara Kapoor,30,769401,8,Kolkata,Legal,5.0
+1031,Aditya Jain,0,355012,2,Noida,Support,3.0
+1032,Dev Patel,57,1130610,NaN,Ahmedabad,Research,4.8
+1033,Pooja Kulkarni,27,1069652,2,Chennai,Operations,2.9
+1034,Ira Mukherjee,36,2464793,8,Ahmedabad,operations,3.3
+1035,Siddharth Nair,38,633205,18,Ahmedabad,Management,2.6
+1036,Ishita Rao,29,846073,2,Hyderabad,Research,NaN
+1037,Diya Menon,30,860259,3,Chennai,Finance,NaN
+1038,Yash Thakur,31,1785890,5,Jaipur,Human Resources,3.9
+1039,Maya Iyer,41,711702,4,Noida,Management,3.3
+1040,Sara Khan,58,874397,1,Ahmedabad,Sales,2.9
+1041,Tara Kapoor,29,1047766,7,Delhi,Sales,Not Rated
+1042,Ananya Bose,32,831065,2,Lucknow,Management,NaN
+1043,NaN,41,586712,4, KOCHI ,Legal,3.5
+1044,Aisha Verma,28,834491,9,Kochi,Engineering,3.4
+1045,Mohit Arora,26,1353664,2, HYDERABAD , I.T. ,4.9
+1046,Ira Mukherjee,52,426447,NaN, delhi ,operations,4.7
+1047,Ananya Bose,49,806905,20,Lucknow,Marketing,2.6
+1048,Mohit Arora,52,510304,27,Hyderabad,Marketing,4.9
+1049,Kriti Rao,41,1447146,11,Bangalore,Information Technology,4.0
+1050,Rahul Sethi,37,324511,2, mumbai ,Management,4.5
+1051,Diya Menon,34,551513,13,Indore,Marketing,4.2
+1052,Rohan Das,22,922917,3, bangalore ,Research,3.2
+1053,Yash Thakur,50,1774211,26,Ahmedabad,Research,3.3
+1054,Yash Thakur,99,723362,13,Indore,Support,2.9
+1055,Rohan Das,99,552643,23,Chennai,Marketing,4.4
+1056,Pooja Kulkarni,39,2110562,17,Kolkata,Engineering,3.4
+1057,Kriti Rao,32,338209,13,Noida,finance,4.4
+1058,Tanvi Shah,41,223794,16,Kochi,Support,3.5
+1059,Ananya Bose,21,955353,2,Lucknow,Engineering,2.9
+1060,Tara Kapoor,60,569035,32,Ahmedabad,HR,3.9
+1061,Diya Menon,45,427688,17,Gurgaon,Support,3.0
+1062,Ira Mukherjee,22,1107288,1,Jaipur,Legal,3.6
+1063,NaN,99,857622,5,Jaipur,Sales,4.3
+1064,Varun Joshi,37,549951,17,Indore,Human Resources,4.4
+1065,Varun Joshi,23,370890,2,Indore,Management,4.8
+1066,Vivaan Shah,28,1211875,2,Pune,Operations,4.1
+1067,Dev Patel,36,1072431,8,Chennai,operations,4.2
+1068,Mohit Arora,44,710185,18,Indore,Operations,3.2
+1069,Aarav Mehta,59,2070868,NaN,Chennai,Management,4.1
+1070,Nisha Reddy,54,416350,25,Ahmedabad,Engineering,4.8
+1071,Aarav Mehta,54,324094,30,Jaipur, FINANCE ,4.7
+1072,Varun Joshi,33,512614,11,Jaipur,Engineering,3.9
+1073,Siddharth Nair,23,731429,3,Mumbai,Research,4.9
+1074,Diya Menon,54,857404,15,Chennai,Sales,4.5
+1075,Akash Tiwari,56,656809,17,Indore,HR,3.0
+1076,Kabir Malhotra,27,910235,8,Hyderabad,it,4.5
+1077,Nikhil Bhat,21,376804,3,NaN,Human Resources,4.7
+1078,Maya Iyer,52,1659287,11,Kochi,Ops,3.7
+1079,Siddharth Nair,32,716866,7,Hyderabad,Information Technology,4.7
+1080,Sara Khan,55,1386566,11,Noida,Sales,2.8
+1081,Yash Thakur,57,905576,9,Bengaluru,Operations,3.0
+1082,Akash Tiwari,38,964189,7,Jaipur,Marketing,4.8
+1083,Yash Thakur,46,1026022,24,Delhi,NaN,4.4
+1084,Dev Patel,34,959404,8,Gurgaon,Marketing,3.4
+1085,Aisha Verma,27,1068029,1,BANGALORE,Sales,3.3
+1086,Varun Joshi,59,1557920,37, delhi ,Management,2.8
+1087,Maya Iyer,47,835608,26, gurugram ,Finance,2.9
+1088,Mohit Arora,22,1107682,1, gurugram ,hr,4.5
+1089,Karan Gill,44,NaN,10,Lucknow,Sales,4.9
+1090,NaN,24,NaN,6, delhi ,Support,4.8
+1091,Rahul Sethi,57,517007,21,Mumbai,Research,4.3
+1092,Ira Mukherjee,60,2019470,41,Noida,Sales,2.7
+1093,Kriti Rao,57,NaN,21,NaN,Engineering,NaN
+1094,Sara Khan,35,341431,10, bangalore ,Management,3.1
+1095,Maya Iyer,99,804749,44,Noida,Sales,2.9
+1096,Diya Menon,41,515684,7,Kolkata,Research,3.0
+1097,Kriti Rao,49,1190855,7,DELHI,Management,3.6
+1098,Diya Menon,32,523810,8,Indore,Legal,3.8
+1099,NaN,26,586793,8,Jaipur,operations,3.1
+1100,Mohit Arora,25,265290,6,Chennai,Research,3.1
+456,Siddharth Nair,45,457869,12,MUMBAI,Other,2.5
+171,Maya Iyer,58,582146,40,MUMBAI,Sales,4.2
+269,Mohit Arora,NaN,865241,4,Kolkata,Research,2.6
+992,Kriti Rao,37,901467,15,Jaipur,finance,NaN
+379,Yash Thakur,26,325193,8, bangalore ,Management,3.4
+306,Rahul Sethi,46,468078,2,BANGALORE,Marketing,3.9
+703,Kriti Rao,40,332570,2,Kochi,it,3.3
+134,Ananya Bose,21,1010783,2,Noida,Support,2.9
+256,Tara Kapoor,56,778822,37,Noida, FINANCE ,4.9
+656,Kriti Rao,41,300737,10,Indore,Legal,3.5
+284,Rohan Das,49,1076185,NaN,Bangalore,NaN,3.8
+268,Sana Sheikh,22,830162,4,Chennai,Engineering,4.9
+836,Karan Gill,32,711148,3,Noida,Marketing,2.8
+606,  ishita rao  ,43,443423,8,Lucknow,Support,3.6
+905,Ishita Rao,44,827003,20,Jaipur,Human Resources,2.9
+164,Tara Kapoor,45,"₹835,764",22,Indore,finance,3.0
+187,  pooja kulkarni  ,52,408131,18,Pune,Research,4.5
+735,Yash Thakur,58,1074890,7, delhi ,Human Resources,4.8
+946,Rahul Sethi,51,1628173,24,Ahmedabad,Engineering,4.1
+339,Yash Thakur,48,630602,22,Jaipur,Finance,2.7
